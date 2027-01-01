@@ -4,11 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Frixus Mendoza | Property Management Bookkeeper</title>
-<meta name="description" content="Frixus Mendoza is a property management bookkeeper and certified QuickBooks Online ProAdvisor. Tenant ledgers, owner draws, bills, reconciliations and monthly reports, kept accurate.">
+<meta name="description" content="Frixus Mendoza is a property management bookkeeper and certified QuickBooks Online ProAdvisor. See sample tenant ledgers, owner statements, reconciliations and cash flow forecasts.">
 <meta property="og:title" content="Frixus Mendoza | Property Management Bookkeeper">
 <meta property="og:description" content="Every rent payment recorded. Every balance explained.">
-<meta property="og:type" content="website">
-<meta name="theme-color" content="#CDFFD8">
+<meta name="theme-color" content="#121A2B">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
@@ -17,188 +16,187 @@
 <body>
 <a class="skip" href="#main">Skip to main content</a>
 
-<header class="bar">
-  <a class="name" href="#top">Frixus Mendoza</a>
+<aside class="side" id="side">
+  <div class="me">
+    <img src="img/frixus-mendoza.jpg" width="1260" height="1125" alt="Frixus Mendoza">
+    <div><strong>Frixus Mendoza</strong><span>Property Management Bookkeeper &amp; Operations Support</span></div>
+  </div>
   <nav aria-label="Main">
-    <a href="#services">Services</a>
-    <a href="#experience">Experience</a>
-    <a href="#certifications">Certifications</a>
-    <a href="#tools">Tools</a>
+    <a href="#/home">Home</a>
+    <a href="#/samples">Work samples</a>
+    <a href="#/services">Services</a>
+    <a href="#/experience">Experience</a>
+    <a href="#/certifications">Certifications</a>
+    <a href="#/about">About</a>
+    <a href="#/contact">FAQs and contact</a>
   </nav>
-  <a class="btn small" href="#contact">Contact me</a>
-</header>
+  <div class="prefs">
+    <button type="button" id="theme" aria-pressed="false">Dark mode</button>
+    <button type="button" id="bigger" aria-pressed="false">Larger text</button>
+  </div>
+</aside>
 
-<main id="main">
-  <section class="hero band" id="top">
-    <div class="wrap">
-      <div class="pitch">
-        <p class="role">Property Management Bookkeeper &amp; Operations Support</p>
-        <h1><span>Every rent payment recorded.</span> <span>Every balance explained.</span></h1>
-        <p class="lead">When an owner asks where the money went, you should have the answer ready. I keep tenant ledgers, bills, owner draws and monthly books accurate, so you do.</p>
-        <p class="actions">
-          <a class="btn" href="mailto:frixusmendoza12@gmail.com?subject=Bookkeeping%20role%20inquiry">Email me about a role</a>
-          <a class="btn ghost" href="#experience">See my experience</a>
-        </p>
-      </div>
-      <div class="portrait">
-        <img class="photo" src="img/frixus-mendoza.jpg" width="1260" height="1125" alt="Frixus Mendoza, smiling, in a black suit, light blue shirt and coral tie">
-        <div class="ledger" role="img" aria-label="Sample tenant ledger: rent charged 1,850 dollars, late fee 50 dollars, payment received 1,900 dollars, balance zero">
-          <b>Tenant ledger</b>
-          <dl>
-            <div><dt>Rent charged</dt><dd>$1,850.00</dd></div>
-            <div><dt>Late fee</dt><dd>$50.00</dd></div>
-            <div><dt>Payment received</dt><dd>&minus;$1,900.00</dd></div>
-            <div class="total"><dt>Balance</dt><dd>$0.00</dd></div>
-          </dl>
-          <small>Sample figures</small>
-        </div>
-      </div>
+<main id="main" tabindex="-1">
+
+<section class="view" id="home">
+  <div class="hero">
+    <div>
+      <h1><span>Every rent payment recorded.</span> <span>Every balance explained.</span></h1>
+      <p class="lead">When an owner asks where the money went, you should have the answer ready. I keep tenant ledgers, bills, owner draws and monthly books accurate, so you do.</p>
+      <p class="actions"><a class="btn" href="#/contact">Contact me</a><a class="btn line" href="#/samples">See my work samples</a></p>
     </div>
-  </section>
+    <img src="img/frixus-mendoza.jpg" width="1260" height="1125" alt="Frixus Mendoza, smiling, in a black suit, light blue shirt and coral tie">
+  </div>
 
-  <section class="proof band" aria-label="At a glance">
-    <div class="wrap">
-      <p><b>About 70</b> properties I help manage in AppFolio</p>
-      <p><b>13-week</b> cash flow forecast, updated weekly</p>
-      <p><b>Certified</b> QuickBooks Online ProAdvisor</p>
-    </div>
-  </section>
+  <div class="strip" aria-label="Tools I work in"><div class="belt" id="belt"></div></div>
 
-  <section class="band" id="services">
-    <div class="wrap">
+  <div class="tiles">
+    <a class="tile wide" href="#/samples?doc=cash">
+      <h2>See a cash shortage weeks before it arrives</h2>
+      <p>This sample 13-week forecast flags three weeks below the cash minimum.</p>
+      <div class="bars" id="miniBars" role="img" aria-label="Sample 13-week cash forecast. Weeks 10 to 12 fall below the 25,000 dollar minimum."></div>
+      <small>Sample data for a fictional company</small>
+    </a>
+    <a class="tile navy" href="#/experience">
+      <p class="figure">About 70</p>
+      <h2>properties I help manage in AppFolio</h2>
+      <p>Receipts, charges, bills, owner draws and lease renewals.</p>
+      <span class="more">See my experience</span>
+    </a>
+    <a class="tile badge" href="#/certifications">
+      <img src="img/quickbooks-proadvisor-badge.png" width="372" height="420" alt="Certified QuickBooks Online ProAdvisor badge">
+      <div><h2>Certified QuickBooks Online ProAdvisor</h2><span class="more">View certificates</span></div>
+    </a>
+    <a class="tile wide" href="#/services">
       <h2>You manage the properties. I keep the numbers right.</h2>
-      <p class="intro">I know the accounting, and I know how a property management office runs day to day.</p>
+      <p>Property management bookkeeping, accounting and operations support from one person.</p>
+      <span class="more">See what I can take on</span>
+    </a>
+  </div>
+</section>
 
-      <div class="main-service">
-        <div>
-          <h3>Property management bookkeeping</h3>
-          <p>From the first rent receipt to the owner's draw, I keep each property's records complete and easy to follow.</p>
-        </div>
-        <ul>
-          <li>Tenant receipts and charges</li>
-          <li>Tenant ledger reviews</li>
-          <li>Bill entry and payment</li>
-          <li>Owner draws</li>
-          <li>Management fees</li>
-          <li>Lease renewals</li>
-        </ul>
-      </div>
+<section class="view" id="samples">
+  <h1>See how I keep the numbers.</h1>
+  <p class="lead">These samples show the kinds of records and reports I work on. The companies and figures are fictional, because my clients' real books stay confidential.</p>
+  <div class="tabs" role="tablist" aria-label="Work samples" id="tabs"></div>
+  <article class="doc" id="doc" role="tabpanel" tabindex="0"></article>
+</section>
 
-      <div class="pair">
-        <div>
-          <h3>Accounting</h3>
-          <p>Books that match the bank, and reports you can make decisions from.</p>
-          <ul>
-            <li>Bank and credit card reconciliations</li>
-            <li>Cleanup of duplicate and miscategorized entries</li>
-            <li>Accounts payable and receivable, with aging reports</li>
-            <li>Monthly P&amp;L and Balance Sheet, prepared for review</li>
-            <li>13-week cash flow forecast</li>
-          </ul>
-        </div>
-        <div>
-          <h3>Operations support</h3>
-          <p>The checks that catch a problem before it reaches payroll, a vendor or a client.</p>
-          <ul>
-            <li>Client invoicing and payment tracking</li>
-            <li>Vendor insurance certificate (COI) audits</li>
-            <li>Timesheet checks before payroll</li>
-            <li>Commission reports</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+<section class="view" id="services">
+  <h1>Hand me the books. Keep your day for the properties.</h1>
+  <div class="service first">
+    <div><h2>Property management bookkeeping</h2><p>From the first rent receipt to the owner's draw, each property's records stay complete and easy to follow.</p></div>
+    <ul><li>Tenant receipts and charges</li><li>Tenant ledger reviews</li><li>Bill entry and payment</li><li>Owner draws</li><li>Management fees</li><li>Lease renewals</li></ul>
+  </div>
+  <div class="two">
+    <div class="service"><h2>Accounting</h2><p>Books that match the bank, and reports you can make decisions from.</p>
+      <ul><li>Bank and credit card reconciliations</li><li>Cleanup of duplicate and miscategorized entries</li><li>A/P and A/R, with aging reports</li><li>Monthly P&amp;L and Balance Sheet, prepared for review</li><li>13-week cash flow forecast</li></ul></div>
+    <div class="service"><h2>Operations support</h2><p>Checks that catch a problem before it reaches payroll, a vendor or a client.</p>
+      <ul><li>Client invoicing and payment tracking</li><li>Vendor insurance certificate (COI) audits</li><li>Timesheet checks before payroll</li><li>Commission reports</li></ul></div>
+  </div>
+  <div class="month">
+    <h2>How a month runs with me</h2>
+    <ol>
+      <li><b>Record</b><span>Receipts, charges and bills go in as they happen.</span></li>
+      <li><b>Match</b><span>Bank and card accounts are checked against the books.</span></li>
+      <li><b>Question</b><span>Anything that looks wrong comes to you early.</span></li>
+      <li><b>Report</b><span>Statements and reports are ready for your review.</span></li>
+    </ol>
+  </div>
+</section>
 
-  <section class="promise band">
-    <div class="wrap">
-      <h2>You won't have to chase me for an update.</h2>
-      <div class="three">
-        <div><h3>I check first</h3><p>I go back to the records before I mark anything as done.</p></div>
-        <div><h3>I ask early</h3><p>If something doesn't look right, I raise it instead of guessing.</p></div>
-        <div><h3>I keep you posted</h3><p>You hear from me about where things stand, before you need to ask.</p></div>
-      </div>
-    </div>
-  </section>
+<section class="view" id="experience">
+  <h1>Experience across rentals, trades and accounting firms.</h1>
+  <div class="filter" role="group" aria-label="Filter experience">
+    <button type="button" data-f="all" aria-pressed="true">All</button>
+    <button type="button" data-f="property" aria-pressed="false">Property management</button>
+    <button type="button" data-f="books" aria-pressed="false">Bookkeeping</button>
+    <button type="button" data-f="ops" aria-pressed="false">Operations</button>
+  </div>
+  <div class="jobs">
+    <article data-g="property books ops"><div><h2>Property management company</h2><p>Bookkeeping and property support</p></div>
+      <p>I help manage about 70 properties in AppFolio. I record tenant receipts and charges, enter and pay bills, process owner draws and management fees, and work on lease renewals. I also review tenant ledgers and keep the master tracker updated, so rent, balances and owner payments are easy to follow.</p></article>
+    <article data-g="books ops"><div><h2>Restoration and plumbing companies</h2><p>Accounting and operations support</p></div>
+      <p>For two sister companies, I update the weekly A/R and A/P aging and the 13-week cash flow forecast, track incoming payments and prepare invoices. I also audit vendor COIs, check timesheets before payroll and build the plumbers' commission reports.</p></article>
+    <article data-g="books"><div><h2>Uptown Studios</h2><p>Full-cycle bookkeeping</p></div>
+      <p>I handled the full bookkeeping cycle in QuickBooks Online: recording and categorizing transactions, reconciling bank and credit card accounts, managing A/P and A/R, and preparing financial and aging reports. I also managed client invoicing, followed outstanding payments, reviewed expenses and coordinated with the team through Wrike to keep billing on time.</p></article>
+    <article data-g="books"><div><h2>AMG Accounting</h2><p>Multi-client bookkeeping</p></div>
+      <p>I supported multiple client accounts. I reconciled bank and credit card accounts, cleaned up duplicate and miscategorized entries, processed A/P and A/R, and prepared the monthly P&amp;L and Balance Sheet for review.</p></article>
+  </div>
+</section>
 
-  <section class="band" id="experience">
-    <div class="wrap">
-      <h2>Experience across rentals, trades and accounting firms</h2>
-      <div class="jobs">
-        <article>
-          <h3>Property management company</h3>
-          <p class="what">Bookkeeping and property support</p>
-          <p>I help manage about 70 properties in AppFolio. I record tenant receipts and charges, enter and pay bills, process owner draws and management fees, and work on lease renewals. I also review tenant ledgers and keep the master tracker updated, so rent, balances and owner payments are easy to follow.</p>
-        </article>
-        <article>
-          <h3>Restoration and plumbing companies</h3>
-          <p class="what">Accounting and operations support</p>
-          <p>For two sister companies, I update the weekly A/R and A/P aging and the 13-week cash flow forecast, track incoming payments and prepare invoices. I also audit vendor COIs, check timesheets before payroll and build the plumbers' commission reports.</p>
-        </article>
-        <article>
-          <h3>Uptown Studios</h3>
-          <p class="what">Full-cycle bookkeeping</p>
-          <p>I handled the full bookkeeping cycle in QuickBooks Online: recording and categorizing transactions, reconciling bank and credit card accounts, managing A/P and A/R, and preparing financial and aging reports. I also managed client invoicing, followed outstanding payments, reviewed expenses and coordinated with the team through Wrike to keep billing on time.</p>
-        </article>
-        <article>
-          <h3>AMG Accounting</h3>
-          <p class="what">Multi-client bookkeeping</p>
-          <p>I supported multiple client accounts. I reconciled bank and credit card accounts, cleaned up duplicate and miscategorized entries, processed A/P and A/R, and prepared the monthly P&amp;L and Balance Sheet for review.</p>
-        </article>
-      </div>
-    </div>
-  </section>
+<section class="view" id="certifications">
+  <h1>Certified in the software your books run on.</h1>
+  <div class="cert">
+    <img src="img/quickbooks-proadvisor-badge.png" width="372" height="420" alt="Intuit QuickBooks Certified QuickBooks Online ProAdvisor badge">
+    <div><h2>QuickBooks Online Accountant Certification</h2><p>I passed the certification exam on January 17, 2026.</p><p><a class="btn" href="certificates/quickbooks-online-proadvisor-2026.pdf">View the certificate</a></p></div>
+  </div>
+  <h2 class="gap">QuickBooks Online training, January 2022</h2>
+  <ul class="courses">
+    <li><a href="certificates/qbo-module-1.pdf">Module 1: Solutions for Clients</a></li>
+    <li><a href="certificates/qbo-module-2.pdf">Module 2: Client Onboarding</a></li>
+    <li><a href="certificates/qbo-modules-3-4.pdf">Modules 3 and 4: Special Onboarding Tasks, Managing Client Work</a></li>
+    <li><a href="certificates/qbo-modules-5-6.pdf">Modules 5 and 6: Supporting Your Small Business Clients, and Banking</a></li>
+    <li><a href="certificates/qbo-live-day-in-the-life.pdf">QuickBooks Online Live: A Day in the Life</a></li>
+  </ul>
+</section>
 
-  <section class="certs band" id="certifications">
-    <div class="wrap">
-      <img src="img/quickbooks-proadvisor-badge.png" width="372" height="420" alt="Intuit QuickBooks Certified QuickBooks Online ProAdvisor badge">
-      <div>
-        <h2>Certified in QuickBooks Online</h2>
-        <p class="intro">I passed the QuickBooks Online Accountant Certification exam on January 17, 2026. <a href="certificates/quickbooks-online-proadvisor-2026.pdf">View the certificate</a></p>
-        <h3>QuickBooks Online training, January 2022</h3>
-        <ul>
-          <li><a href="certificates/qbo-module-1.pdf">Module 1: Solutions for Clients</a></li>
-          <li><a href="certificates/qbo-module-2.pdf">Module 2: Client Onboarding</a></li>
-          <li><a href="certificates/qbo-modules-3-4.pdf">Modules 3 and 4: Special Onboarding Tasks, Managing Client Work</a></li>
-          <li><a href="certificates/qbo-modules-5-6.pdf">Modules 5 and 6: Supporting Your Small Business Clients, and Banking</a></li>
-          <li><a href="certificates/qbo-live-day-in-the-life.pdf">QuickBooks Online Live: A Day in the Life</a></li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="tools">
-    <div class="wrap">
-      <h2>Tools I already work in</h2>
-      <dl class="tools">
-        <div><dt>Property management</dt><dd>AppFolio</dd></div>
-        <div><dt>Accounting</dt><dd>QuickBooks Online, QuickBooks Time, AR Workflow</dd></div>
-        <div><dt>Job and project management</dt><dd>ServiceTitan, DASH (Next Gear), Wrike</dd></div>
-        <div><dt>Spreadsheets and files</dt><dd>Excel, Google Sheets, Google Drive</dd></div>
-        <div><dt>Communication</dt><dd>Slack, Microsoft Teams, Outlook, ClarityVoice</dd></div>
+<section class="view" id="about">
+  <h1>You won't have to chase me for an update.</h1>
+  <div class="bio">
+    <div>
+      <p class="lead">I'm Frixus Mendoza, a bookkeeper and operations support freelancer.</p>
+      <p>I've worked across property management, restoration, plumbing and accounting firms. That mix matters in your office: I know how a late rent payment, a contractor's bill and an owner's draw connect, and where each one belongs in the books.</p>
+      <dl>
+        <div><dt>I check first</dt><dd>I go back to the records before I mark anything as done.</dd></div>
+        <div><dt>I ask early</dt><dd>If something doesn't look right, I raise it instead of guessing.</dd></div>
+        <div><dt>I keep you posted</dt><dd>You hear from me about where things stand, before you need to ask.</dd></div>
       </dl>
     </div>
-  </section>
+    <img src="img/frixus-mendoza.jpg" width="1260" height="1125" alt="Portrait of Frixus Mendoza">
+  </div>
+  <h2 class="gap">Tools I already work in</h2>
+  <dl class="tools" id="tools"></dl>
+</section>
 
-  <section class="contact band" id="contact">
-    <div class="wrap">
-      <h2>Need someone who can own the books and understand the properties?</h2>
-      <p>Tell me about the role, your portfolio and the software you use.</p>
-      <p><a class="mail" href="mailto:frixusmendoza12@gmail.com?subject=Bookkeeping%20role%20inquiry">frixusmendoza12@gmail.com</a></p>
-      <button class="btn ghost" id="copy" type="button">Copy email address</button>
-      <span id="copied" role="status"></span>
+<section class="view" id="contact">
+  <h1>Need someone who can own the books and understand the properties?</h1>
+  <div class="talk">
+    <form id="form" novalidate>
+      <h2>Send me a message</h2>
+      <label for="fName">Your name</label><input id="fName" name="name" autocomplete="name" required>
+      <label for="fMail">Your email</label><input id="fMail" name="email" type="email" autocomplete="email" required>
+      <label for="fNeed">What do you need?</label>
+      <select id="fNeed" name="need"><option>Property management bookkeeping</option><option>Accounting</option><option>Operations support</option><option>A mix of these</option></select>
+      <label for="fMsg">About the role</label><textarea id="fMsg" name="msg" rows="5" placeholder="How many properties, and which software?" required></textarea>
+      <p class="error" id="err" role="alert"></p>
+      <button class="btn" type="submit">Write the email</button>
+      <small>This opens your email app with the message filled in.</small>
+    </form>
+    <div>
+      <h2>Or email me directly</h2>
+      <p><a class="mail" href="mailto:frixusmendoza12@gmail.com">frixusmendoza12@gmail.com</a></p>
+      <p><button class="btn line" type="button" id="copy">Copy email address</button> <span id="copied" role="status"></span></p>
+      <h2 class="gap">Common questions</h2>
+      <div id="faqs"></div>
     </div>
-  </section>
+  </div>
+</section>
+
 </main>
 
-<footer class="band"><div class="wrap"><span>Frixus Mendoza</span><a href="#top">Back to top</a></div></footer>
+<nav class="dock" aria-label="Quick navigation">
+  <a href="#/home">Home</a><a href="#/samples">Samples</a><a href="#/services">Services</a><a href="#/contact">Contact</a><button type="button" id="menu" aria-expanded="false" aria-controls="side">Menu</button>
+</nav>
 
-<script>
-document.getElementById('copy').addEventListener('click', async () => {
-  const out = document.getElementById('copied');
-  try { await navigator.clipboard.writeText('frixusmendoza12@gmail.com'); out.textContent = 'Copied'; }
-  catch { out.textContent = 'Please select and copy the address above'; }
-});
-</script>
+<button class="ask" type="button" id="askBtn" aria-expanded="false" aria-controls="ask" aria-label="Ask a question">Ask</button>
+<section class="chat" id="ask" hidden aria-label="Quick answers">
+  <header><strong>Quick answers</strong><button type="button" id="askClose">Close</button></header>
+  <div id="log" aria-live="polite"></div>
+  <form id="askForm"><label class="sr" for="askIn">Your question</label><input id="askIn" autocomplete="off" placeholder="Try: Do you know AppFolio?"><button type="submit">Ask</button></form>
+  <small>Automatic answers from this page. Nothing is saved.</small>
+</section>
+
+<script src="app.js"></script>
 </body>
 </html>
