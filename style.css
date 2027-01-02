@@ -34,7 +34,7 @@ main{margin-left:272px;padding:clamp(28px,4vw,56px) clamp(18px,4vw,60px) 110px}.
 .hero img{height:400px;width:100%;object-fit:cover;object-position:50% 15%;border-radius:28px 28px 28px 140px}
 .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
 .strip{margin:32px 0 20px;overflow:hidden;border-block:1px solid color-mix(in srgb,var(--ink) 30%,transparent)}
-.belt{display:flex;width:max-content;animation:run 45s linear infinite}.belt div{display:flex}.belt span{padding:14px 26px;font-weight:600;white-space:nowrap}.strip:hover .belt{animation-play-state:paused}
+.belt{display:flex;width:max-content;animation:run 60s linear infinite}.belt div{display:flex}.belt span{display:grid;justify-items:center;gap:8px;padding:18px 20px;font-size:.875rem;font-weight:600;white-space:nowrap}.belt img{box-sizing:content-box;width:40px;height:40px;object-fit:contain;padding:10px;background:#fff;border-radius:16px;box-shadow:0 8px 18px -10px rgba(18,26,43,.5)}.strip:hover .belt{animation-play-state:paused}
 @keyframes run{to{transform:translateX(-50%)}}
 .tiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
 .tile{background:var(--paper);color:var(--ink);text-decoration:none;border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:10px;transition:transform .18s}

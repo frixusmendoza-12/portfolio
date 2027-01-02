@@ -10,19 +10,20 @@ const table = (head, rows, cls = '') => `<div class="scroll"><table class="${cls
 
 /* ---- tools and questions ---- */
 const TOOLS = {
-  'Property management': ['AppFolio'],
-  'Accounting': ['QuickBooks Online', 'QuickBooks Time', 'AR Workflow'],
-  'Job and project management': ['ServiceTitan', 'DASH (Next Gear)', 'Wrike'],
-  'Spreadsheets and files': ['Excel', 'Google Sheets', 'Google Drive'],
+  'Property management': ['AppFolio', 'Rent Manager', 'DoorLoop', 'Buildium'],
+  'Accounting': ['QuickBooks Online', 'AR Workflow'],
+  'Job and project management': ['ServiceTitan', 'DASH (Next Gear)', 'Wrike', 'Monday.com'],
+  'Spreadsheets': ['Google Sheets'],
   'Communication': ['Slack', 'Microsoft Teams', 'Outlook', 'ClarityVoice']
 };
+const ICONS = {'AppFolio': 'appfolio', 'Rent Manager': 'rentmanager', 'DoorLoop': 'doorloop', 'Buildium': 'buildium', 'QuickBooks Online': 'quickbooks', 'AR Workflow': 'arworkflow', 'ServiceTitan': 'servicetitan', 'DASH (Next Gear)': 'dash', 'Wrike': 'wrike', 'Monday.com': 'monday', 'Google Sheets': 'sheets', 'Slack': 'slack', 'Microsoft Teams': 'teams', 'Outlook': 'outlook', 'ClarityVoice': 'clarityvoice'};
 $('tools').innerHTML = Object.entries(TOOLS).map(([k, v]) => `<div><dt>${k}</dt><dd>${v.join(', ')}</dd></div>`).join('');
-const chips = Object.values(TOOLS).flat().map(t => `<span>${t}</span>`).join('');
+const chips = Object.values(TOOLS).flat().map(t => `<span><img src="img/tools/${ICONS[t]}.png" alt="" width="40" height="40">${t}</span>`).join('');
 $('belt').innerHTML = `<div>${chips}</div><div aria-hidden="true">${chips}</div>`;
 
 const FAQ = [
   {q: 'What property management work can you take on?', k: 'property tenant rent owner draw lease ledger appfolio landlord', a: 'I record tenant receipts and charges, enter and pay bills, process owner draws and management fees, review tenant ledgers and work on lease renewals. I do this in AppFolio today.'},
-  {q: 'Which accounting software do you use?', k: 'software tool tools quickbooks qbo app system program excel servicetitan', a: 'QuickBooks Online is my main accounting software, and I am a certified ProAdvisor. I also work in AppFolio, ServiceTitan, DASH, Excel and Google Sheets.'},
+  {q: 'Which accounting software do you use?', k: 'software tool tools quickbooks qbo app system program servicetitan buildium doorloop manager', a: 'QuickBooks Online is my main accounting software, and I am a certified ProAdvisor. For property management I use AppFolio, Rent Manager, DoorLoop and Buildium. I also work in ServiceTitan, DASH and Google Sheets.'},
   {q: 'Can you clean up books that are behind?', k: 'clean cleanup messy behind duplicate fix reconcile reconciliation bank books bookkeeping', a: 'I have cleaned up duplicate and miscategorized entries and reconciled bank and credit card accounts for several clients. Tell me how far behind the books are and I will tell you where I would start.'},
   {q: 'Can I see your work?', k: 'work sample samples example portfolio report statement', a: 'Yes. The Work samples page has a tenant ledger, owner statement, bank reconciliation, A/R aging and 13-week cash flow. They use fictional companies because client books are confidential.'},
   {q: 'How do I reach you about a role?', k: 'contact hire email reach role job rate price cost available start interview', a: 'Email ' + MAIL + ' with the role, the number of properties and the software you use. We can settle rate, hours and start date from there.'}
